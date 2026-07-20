@@ -2,6 +2,8 @@
 
 MINISAT-1 is a complete, custom-built On-Board Computer (OBC) and Ground Station (GS) architecture designed for model rockets and miniature spaceframes. The system emphasizes robust state-machine logic, high-speed binary telemetry, and offline remote control.
 
+** 🌐 [View the Project Portfolio Page](https://sasha081205.github.io/minisat-1/)** 
+
 ## 📐 System Architecture
 
 The project is split into two distinct hardware nodes:
@@ -46,8 +48,3 @@ The OBC operates autonomously based on IMU acceleration data, progressing throug
 5. **DESCENT:** Parachute deployment phase.
 6. **LANDED:** Stabilization at ~1G detected. Triggers a high-frequency recovery beacon (buzzer) to locate the hardware.
 7. **ABORT:** Manual override state. Halts autonomous transitions and resets the mission after 5 seconds.
-
-
-## Check the website
-
-Check my project website

@@ -46,3 +46,8 @@ The OBC operates autonomously based on IMU acceleration data, progressing throug
 5. **DESCENT:** Parachute deployment phase.
 6. **LANDED:** Stabilization at ~1G detected. Triggers a high-frequency recovery beacon (buzzer) to locate the hardware.
 7. **ABORT:** Manual override state. Halts autonomous transitions and resets the mission after 5 seconds.
+
+
+## Check the website
+
+Check my project website
